@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
-import { BUSINESS, NAV_ITEMS } from '../data/business';
+import { BUSINESS, NAV_ITEMS } from '../../data/business';
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -39,7 +39,7 @@ export function Header() {
             <a
               key={item.href}
               href={item.href}
-              className="rounded-sm py-1 text-sm font-normal text-muted transition-colors hover: text-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green"
+              className="rounded-sm py-1 text-sm font-normal text-muted transition-colors hover:text-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green"
             >
               {item.label}
             </a>
@@ -53,8 +53,8 @@ export function Header() {
             rel="noopener noreferrer"
             className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-md bg-green px-3.5 py-2 text-xs font-medium tracking-wide text-on-dark transition-colors bg-[var(--color-green-brand)] active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green sm:px-4 sm:py-2.5 sm:text-sm"
           >
-            <span className="hidden sm:inline ">Agendar pelo WhatsApp</span>
-            <span className="sm:hidden ">Agendar</span>
+            <span className="hidden sm:inline">Agendar pelo WhatsApp</span>
+            <span className="sm:hidden">Agendar</span>
             <ArrowUpRight className="h-3.5 w-3.5 shrink-0 opacity-85" strokeWidth={1.8} aria-hidden="true" />
           </a>
 
@@ -75,7 +75,7 @@ export function Header() {
         </div>
       </div>
 
-      {/* Mobile navigation drawer */}
+      {/* Mobile navigation */}
       {menuOpen && (
         <nav
           id="menu-mobile"

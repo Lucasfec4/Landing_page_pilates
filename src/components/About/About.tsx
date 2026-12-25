@@ -1,5 +1,5 @@
 import { ArrowUpRight } from 'lucide-react';
-import { BUSINESS } from '../data/business';
+import { BUSINESS } from '../../data/business';
 
 const FIRST_CONTACT_STEPS = [
   {
@@ -85,7 +85,6 @@ export function About() {
             </div>
           </div>
 
-          {/* Deep Walnut-Brown panel paired with Eucalyptus-Green CTA */}
           <div className="rounded-lg bg-brown-panel p-6 text-on-dark sm:p-9 lg:col-span-6">
             <div className="flex items-center gap-2">
               <span className="inline-block h-2 w-2 rounded-full bg-green-brand" aria-hidden="true" />

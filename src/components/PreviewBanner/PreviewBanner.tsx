@@ -1,4 +1,4 @@
-import { BUSINESS } from '../data/business';
+import { BUSINESS } from '../../data/business';
 
 export function PreviewBanner() {
   return (

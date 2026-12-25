@@ -4,7 +4,6 @@
   --font-serif: "Instrument Serif", Georgia, Cambria, "Times New Roman", Times, serif;
   --font-sans: "Outfit", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
-  /* Base fria derivada do fundo #EAEAEA da logo */
   --color-canvas: #F4F5F3;
   --color-surface: #FAFBFA;
   --color-stone: #EAEAE8;
@@ -13,20 +12,17 @@
   --color-ink: #212522;
   --color-muted: #525852;
 
-  /* Principal 1: Marrom Nogueira da logo (#7F6E50) + variações acessíveis */
   --color-brown-brand: #7F6E50;
   --color-brown: #584B35;
   --color-brown-hover: #463B29;
   --color-brown-panel: #3D3424;
   --color-brown-soft: #EFEBE4;
 
-  /* Principal 2: Verde Eucalipto/Sálvia Fria da logo (#788F72) + variações acessíveis */
   --color-green-brand: #788F72;
   --color-green: #4B6046;
   --color-green-hover: #3D4F39;
   --color-green-soft: #E6ECE4;
 
-  /* Secundárias de apoio da logo (#BCB99A, #B76033, #E5C7AE) */
   --color-olive-sand: #BCB99A;
   --color-terracotta: #B76033;
   --color-peach-sand: #E5C7AE;
