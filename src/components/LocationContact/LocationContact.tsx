@@ -1,5 +1,5 @@
 import { ArrowUpRight, Instagram, MapPin, MessageCircle } from 'lucide-react';
-import { BUSINESS } from '../data/business';
+import { BUSINESS } from '../../data/business';
 
 export function LocationContact() {
   return (
@@ -23,7 +23,6 @@ export function LocationContact() {
         </div>
 
         <div className="mt-10 grid gap-6 lg:grid-cols-12 lg:gap-8">
-          {/* Address card */}
           <div className="flex flex-col justify-between rounded-lg border border-line bg-surface p-6 sm:p-8 lg:col-span-7">
             <div className="space-y-6">
               <div className="flex items-center gap-2.5 text-brown-brand">
@@ -66,7 +65,6 @@ export function LocationContact() {
             </div>
           </div>
 
-          {/* Direct channels card */}
           <div className="flex flex-col justify-between gap-6 rounded-lg border border-line bg-surface p-6 sm:p-8 lg:col-span-5">
             <div className="space-y-3">
               <p className="text-xs font-medium tracking-wider text-brown-brand uppercase">

@@ -20,7 +20,6 @@ export function PhotoPlaceholder({
       aria-label={`${title} — ${caption}`}
       className={`relative flex w-full flex-col items-center justify-center overflow-hidden rounded-lg border border-line bg-green-soft/45 p-6 text-center ${aspectClassName}`}
     >
-      {/* Architectural grid & oval lines in brand green & walnut brown */}
       <svg
         aria-hidden="true"
         viewBox="0 0 400 250"

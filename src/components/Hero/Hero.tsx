@@ -1,5 +1,5 @@
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
-import { BUSINESS } from '../data/business';
+import { BUSINESS } from '../../data/business';
 
 export function Hero() {
   return (
@@ -60,7 +60,6 @@ export function Hero() {
               </a>
             </div>
 
-            {/* Architectural metadata ledger with subtle logo palette accents */}
             <dl className="grid grid-cols-1 gap-4 border-t border-line pt-6 sm:grid-cols-2">
               <div className="space-y-1">
                 <dt className="flex items-center gap-2 text-xs font-medium tracking-wider text-green uppercase">

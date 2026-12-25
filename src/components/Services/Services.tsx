@@ -1,6 +1,6 @@
 import { ArrowUpRight, Minus, Sparkles } from 'lucide-react';
-import { BUSINESS } from '../data/business';
-import { PhotoPlaceholder } from './PhotoPlaceholder';
+import { BUSINESS } from '../../data/business';
+import { PhotoPlaceholder } from '../PhotoPlaceholder/PhotoPlaceholder';
 
 export function Services() {
   return (
@@ -30,7 +30,7 @@ export function Services() {
         </div>
 
         <div className="mt-10 grid gap-6 md:grid-cols-2 lg:gap-8">
-          {/* Block 1: Pilates (Protagonismo Verde Eucalipto da Logo) */}
+          {/* Block 1: Pilates */}
           <article className="flex flex-col justify-between rounded-lg border border-green-brand/35 bg-surface p-5 sm:p-7">
             <div className="space-y-6">
               <div className="overflow-hidden rounded-md border border-line bg-stone">
@@ -96,7 +96,7 @@ export function Services() {
             </div>
           </article>
 
-          {/* Block 2: Estética (Protagonismo Marrom Nogueira + toque Areia-Pêssego da Logo) */}
+          {/* Block 2: Estética */}
           <article className="flex flex-col justify-between rounded-lg border border-brown-brand/35 bg-surface p-5 sm:p-7">
             <div className="space-y-6">
               <PhotoPlaceholder

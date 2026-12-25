@@ -1,4 +1,4 @@
-import { BUSINESS, NAV_ITEMS } from '../data/business';
+import { BUSINESS, NAV_ITEMS } from '../../data/business';
 
 export function Footer() {
   return (
